@@ -165,9 +165,9 @@ U **WebApp/Components/Pages** obriši početne stranice *Home.razor*, *Counter.r
     </div>
 </div>
 
-<input type="checkbox" title="Otvori meni" class="navbar-toggler" />
+<input id="nav-menu-toggle" type="checkbox" title="Otvori meni" class="navbar-toggler" />
 
-<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+<div class="nav-scrollable" onclick="document.getElementById('nav-menu-toggle')?.click()">
     <nav class="flex-column">
         <div class="nav-item px-3">
             <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
